@@ -1,0 +1,20 @@
+{
+  "name": "cu2qu",
+  "package": "cu2qu",
+  "version": "1.0.0",
+  "title": "مكتبة cu2qu — مكتبة cu2qu للغة APL للغة APL",
+  "description": "مكتبة cu2qu للغة APL. كلمات عربية للغة APL تلف حزمة cu2qu.",
+  "entry": "cu2qu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cu2qu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cu2qu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cu2qu"
+}
