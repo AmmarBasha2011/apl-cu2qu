@@ -3,7 +3,7 @@
  "package": "cu2qu",
  "version": "1.0.0",
  "title": "مكتبة cu2qu للغة APL",
- "description": "مكتبة cu2qu للغة APL. كلمات عربية للغة APL تلف حزمة cu2qu.",
+ "description": "تحويل منحنيات بيزييه التكعيبية إلى تربيعية بأسماء عربية: أقلام الرسم وإضافة المكوّنات.",
  "entry": "cu2qu_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
